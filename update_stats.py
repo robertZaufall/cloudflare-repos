@@ -586,6 +586,11 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "shellflip": "observability-systems",
         "wildcard": "observability-systems",
         "cbpfc": "observability-systems",
+        # Evidence 2026-12-15: oxlint-config is the shared Oxlint rule preset
+        # (npm @cloudflare/oxlint-config) for Cloudflare JavaScript/TypeScript
+        # projects, not Workers-specific; no topics, so it fell to the Workers
+        # default bucket.
+        "oxlint-config": "observability-systems",
         "cloudflare-docs": "docs-templates-community",
         "nimbus": "docs-templates-community",
         "cloudflare-blog": "docs-templates-community",
