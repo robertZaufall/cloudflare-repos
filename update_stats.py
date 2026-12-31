@@ -82,6 +82,9 @@ README_DESCRIPTION_FALLBACKS: dict[str, str] = {
     "claude-managed-agents": "Run Claude Managed Agents on Cloudflare with a customizable control plane for container and isolate sandboxes.",
     "python-workers-examples": "Examples for writing Cloudflare Workers in Python.",
     "containers-demos": "Durable Object Container examples for Cloudflare Containers.",
+    # README evidence 2026-12-31.
+    "meet": "Demo WebRTC application built with Cloudflare Realtime SFU.",
+    "api-schemas": "OpenAPI schemas for the Cloudflare API.",
 }
 
 
@@ -533,6 +536,8 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "containers": "workers-pages-runtime",
         "containers-demos": "workers-pages-runtime",
         "ci": "workers-pages-runtime",
+        # Evidence 2026-12-31: Meet is a Cloudflare Realtime demo deployed to Workers with Wrangler.
+        "meet": "workers-pages-runtime",
         "workers-for-platforms-example": "workers-pages-runtime",
         "agents": "ai-agents-mcp",
         "agents-starter": "ai-agents-mcp",

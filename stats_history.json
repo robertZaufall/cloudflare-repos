@@ -33375,8 +33375,8 @@
         },
         "cloudflare/agents": {
           "forks": 934,
-          "pushed_at": "2026-12-30T18:58:38Z",
-          "stars": 6356
+          "pushed_at": "2026-12-31T10:46:12Z",
+          "stars": 6357
         },
         "cloudflare/agents-starter": {
           "forks": 314,
@@ -33415,11 +33415,11 @@
         },
         "cloudflare/cf": {
           "forks": 110,
-          "pushed_at": "2026-12-30T22:20:48Z",
+          "pushed_at": "2026-12-31T11:27:42Z",
           "stars": 1330
         },
         "cloudflare/cf-terraforming": {
-          "forks": 175,
+          "forks": 176,
           "pushed_at": "2026-12-30T17:02:12Z",
           "stars": 1436
         },
@@ -33449,9 +33449,9 @@
           "stars": 1786
         },
         "cloudflare/cloudflare-docs": {
-          "forks": 17938,
-          "pushed_at": "2026-12-31T00:28:20Z",
-          "stars": 5645
+          "forks": 17940,
+          "pushed_at": "2026-12-31T10:28:49Z",
+          "stars": 5646
         },
         "cloudflare/cloudflare-go": {
           "forks": 779,
@@ -33459,9 +33459,9 @@
           "stars": 2138
         },
         "cloudflare/cloudflare-os": {
-          "forks": 1560,
-          "pushed_at": "2026-12-31T05:29:18Z",
-          "stars": 12249
+          "forks": 1559,
+          "pushed_at": "2026-12-31T08:46:16Z",
+          "stars": 12251
         },
         "cloudflare/cloudflare-os-starter": {
           "forks": 144,
@@ -33479,14 +33479,14 @@
           "stars": 841
         },
         "cloudflare/cloudflared": {
-          "forks": 1618,
+          "forks": 1617,
           "pushed_at": "2026-12-28T15:48:55Z",
-          "stars": 17158
+          "stars": 17163
         },
         "cloudflare/computer": {
           "forks": 611,
           "pushed_at": "2026-12-30T16:33:14Z",
-          "stars": 10073
+          "stars": 10074
         },
         "cloudflare/containers-demos": {
           "forks": 20,
@@ -33505,7 +33505,7 @@
         },
         "cloudflare/forge": {
           "forks": 70,
-          "pushed_at": "2026-12-30T06:31:14Z",
+          "pushed_at": "2026-12-31T06:32:26Z",
           "stars": 1237
         },
         "cloudflare/foundations": {
@@ -33529,14 +33529,14 @@
           "stars": 334
         },
         "cloudflare/kitesurf": {
-          "forks": 210,
-          "pushed_at": "2026-12-30T18:47:52Z",
-          "stars": 3327
+          "forks": 211,
+          "pushed_at": "2026-12-31T11:42:54Z",
+          "stars": 3350
         },
         "cloudflare/kumo": {
           "forks": 219,
           "pushed_at": "2026-12-30T20:03:13Z",
-          "stars": 4435
+          "stars": 4436
         },
         "cloudflare/lol-html": {
           "forks": 125,
@@ -33551,7 +33551,7 @@
         "cloudflare/mcp-server-cloudflare": {
           "forks": 600,
           "pushed_at": "2026-12-21T10:57:48Z",
-          "stars": 4562
+          "stars": 4563
         },
         "cloudflare/meet": {
           "forks": 359,
@@ -33560,8 +33560,8 @@
         },
         "cloudflare/nimbus": {
           "forks": 75,
-          "pushed_at": "2026-12-30T20:10:48Z",
-          "stars": 1816
+          "pushed_at": "2026-12-31T11:50:05Z",
+          "stars": 1817
         },
         "cloudflare/origin-ca-issuer": {
           "forks": 85,
@@ -33574,7 +33574,7 @@
           "stars": 618
         },
         "cloudflare/pingora": {
-          "forks": 1913,
+          "forks": 1914,
           "pushed_at": "2026-12-22T21:27:02Z",
           "stars": 28637
         },
@@ -33599,9 +33599,9 @@
           "stars": 1187
         },
         "cloudflare/security-audit-skill": {
-          "forks": 6337,
+          "forks": 6338,
           "pushed_at": "2026-12-17T12:50:39Z",
-          "stars": 91436
+          "stars": 91468
         },
         "cloudflare/serverless-registry": {
           "forks": 131,
@@ -33616,7 +33616,7 @@
         "cloudflare/skills": {
           "forks": 411,
           "pushed_at": "2026-12-17T18:34:58Z",
-          "stars": 3826
+          "stars": 3829
         },
         "cloudflare/speedtest": {
           "forks": 93,
@@ -33631,7 +33631,7 @@
         "cloudflare/templates": {
           "forks": 1097,
           "pushed_at": "2026-12-30T04:49:57Z",
-          "stars": 2201
+          "stars": 2203
         },
         "cloudflare/terraform-provider-cloudflare": {
           "forks": 915,
@@ -33645,13 +33645,13 @@
         },
         "cloudflare/vinext": {
           "forks": 540,
-          "pushed_at": "2026-12-29T22:21:34Z",
-          "stars": 9490
+          "pushed_at": "2026-12-31T11:52:49Z",
+          "stars": 9491
         },
         "cloudflare/web-bot-auth": {
           "forks": 52,
           "pushed_at": "2026-12-26T19:44:00Z",
-          "stars": 204
+          "stars": 205
         },
         "cloudflare/wirefilter": {
           "forks": 125,
@@ -33661,7 +33661,7 @@
         "cloudflare/workerd": {
           "forks": 900,
           "pushed_at": "2026-12-30T22:28:35Z",
-          "stars": 9959
+          "stars": 9960
         },
         "cloudflare/workers-oauth-provider": {
           "forks": 152,
@@ -33671,12 +33671,12 @@
         "cloudflare/workers-rs": {
           "forks": 488,
           "pushed_at": "2026-12-30T00:17:23Z",
-          "stars": 3851
+          "stars": 3852
         },
         "cloudflare/workers-sdk": {
-          "forks": 1721,
-          "pushed_at": "2026-12-30T12:29:20Z",
-          "stars": 4868
+          "forks": 1722,
+          "pushed_at": "2026-12-31T10:32:07Z",
+          "stars": 4872
         },
         "cloudflare/workers-types": {
           "forks": 93,
